@@ -22,7 +22,7 @@ Automated deployment script for setting up a **DNSTT (DNS Tunnel)** server with 
 
 ```bash
 # Download and run
-wget https://raw.githubusercontent.com/jams24/dnstt-server-deployer/main/deploy_dnstt_server.sh
+wget https://raw.githubusercontent.com/jams24/dnstt-server/main/deploy_dnstt_server.sh
 chmod +x deploy_dnstt_server.sh
 sudo ./deploy_dnstt_server.sh
 ```
