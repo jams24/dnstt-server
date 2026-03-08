@@ -85,6 +85,17 @@ journalctl -u dnstt-server -f
 journalctl -u badvpn-udpgw -f
 ```
 
+## Security Notes
+
+- Change default SSH credentials immediately after setup
+- Consider restricting SSH access to tunnel-only (no shell login)
+- Regularly update DNSTT binary to patch vulnerabilities
+- Use strong, unique passwords for the tunnel user
+
+## Contributing
+
+Contributions are welcome! Please open an issue or submit a pull request.
+
 ## License
 
 MIT License - Feel free to use and modify.
